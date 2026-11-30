@@ -32,4 +32,23 @@ class Bank:
 
         else:
             ("Insuffucient balance")
-    
+
+
+    #Q2 object creation
+Acc_No = int(input('Enter Account Number: '))
+H_name = input("Enter holders name: ")
+Balance = float(input('Enter bank balance'))
+
+b1 = Bank(Acc_No,H_name,Balance)
+
+#initial balance
+print("Initial balance: ",b1.get_balance())
+
+#deposit
+b1.deposit(3000)
+print("Total:",b1.get_balance())
+
+#withdrawal
+b1.withdrawal(2000)
+print("After withdraw: ",b1.get_balance())
+
