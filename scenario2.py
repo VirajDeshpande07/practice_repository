@@ -71,12 +71,12 @@ e1.display()
 e2.display()
 
 t1 = threading.Thread(target = e1.generate_report)
-t2 = threading.Thread(target = e2.generate_report)
+
 
 t1.start()
-t2.start()
+
 
 t1.join()
-t2.join()
+
 
 print("Execution Complete")
