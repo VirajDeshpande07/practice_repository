@@ -23,29 +23,30 @@ class Bank:
         if amount <= 0:
             raise ValueError("Invalid withdrawal amount")
             self.__balance -= amount
-            print("Amount withdrawed")
-
-        else:
-            ("Insuffucient balance")
 
     
-
-
     #Q2 object creation
 Acc_No = int(input('Enter Account Number: '))
 H_name = input("Enter holders name: ")
 Balance = float(input('Enter bank balance'))
 
 b1 = Bank(Acc_No,H_name,Balance)
+amount = float(input("enter amount: "))
+try:
+    b1.deposit(amount)
+except ValueError as e:
+    print(e)    
 
-#initial balance
-print("Initial balance: ",b1.get_balance())
+try:
+    b1.deposit(amount)
+except ValueError as e:
+    print(e)
 
-#deposit
-b1.deposit(3000)
-print("Total: ",b1.get_balance())
+try:
+    b1.withdrawal(amount)
+except ValueError as e:
+    print(e)
+    
+                                                  
 
-#withdrawal
-b1.withdrawal(2000)
-print("After withdraw: ",b1.get_balance())
 
