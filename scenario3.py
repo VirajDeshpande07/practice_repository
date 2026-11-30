@@ -41,3 +41,43 @@ class Book:
         print("Book Author: ",self.author)
         print("Rating: ",self.__rating)
         print("Issue Date: ",self.issue_date)
+
+# q5 Create a Category container class to store multiple book objects in a list.
+class Category:
+    def __init__(self,category_name):
+        self.category_name = category_name
+        self.books = []
+
+    def add_book(self,book):
+        self.books.append(book)
+
+    def display_books(self):
+        print("\n ---Cateogry Details---")
+
+        print("Category: ",self.category_name)
+
+        for book in self.books:
+            book.display()
+
+# main program 
+print("\n ====Library Management System =====")
+category_name = input("Enter Book Category: ")
+c1 = Category(category_name)
+
+n = int(input("Enter number of books: "))
+
+for i in range(n):
+    print("Enter book details")
+
+    bookid = int(input('Enter book id: '))
+    bname = input("Enter book name: ")
+    author = input("Enter book author: ")
+
+    choice = input('Is this book premium Yes/No: ')
+
+    if choice.lower() == 'yes':
+        b1 = PremiumBook(bookid,bname,author)
+
+    else:
+        b1 = Book(bookid,bname,author)
+        
