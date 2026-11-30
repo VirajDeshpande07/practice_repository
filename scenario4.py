@@ -15,23 +15,20 @@ class Bank:
         self.__balance = balance
 
     def deposit(self,amount):
-        if amount > 0:
+        if amount < 0:
+            raise ValueError("Invalid deposit amount")
             self.__balance += amount
-            print("Amount deposited successfully")
-
-        else:
-            ("Amount is not enough")
 
     def withdrawal(self,amount):
         if amount <= 0:
-            print("Amount should be greater than 0")
-
-        elif amount <= self.__balance:
+            raise ValueError("Invalid withdrawal amount")
             self.__balance -= amount
             print("Amount withdrawed")
 
         else:
             ("Insuffucient balance")
+
+    
 
 
     #Q2 object creation
@@ -46,7 +43,7 @@ print("Initial balance: ",b1.get_balance())
 
 #deposit
 b1.deposit(3000)
-print("Total:",b1.get_balance())
+print("Total: ",b1.get_balance())
 
 #withdrawal
 b1.withdrawal(2000)
