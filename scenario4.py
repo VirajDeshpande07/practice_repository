@@ -8,6 +8,10 @@ class Bank:
         self.H_name = H_name
         self.__balance = balance
 
+        #stores opening date of account
+        self.date = date(2024,5,10)
+        print("Account Age: ",(date.today() - self.date).days,"days")
+
     def get_balance(self):
         return self.__balance   #getter 
 
@@ -28,7 +32,7 @@ class Bank:
     #Q2 object creation
 Acc_No = int(input('Enter Account Number: '))
 H_name = input("Enter holders name: ")
-Balance = float(input('Enter bank balance'))
+Balance = float(input('Enter bank balance: '))
 
 b1 = Bank(Acc_No,H_name,Balance)
 amount = float(input("enter amount: "))
@@ -46,7 +50,7 @@ try:
     b1.withdrawal(amount)
 except ValueError as e:
     print(e)
-    
-                                                  
+
+
 
 
