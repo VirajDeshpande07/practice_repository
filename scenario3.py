@@ -18,3 +18,10 @@ class Book:
 
     def get_rating(self):
         return self.__rating  #getter method
+
+    def set_rating(self,rating):
+        if rating < 0 or rating > 5:
+            raise ValueError("Rating must be between 0 to 5")
+
+        self.__rating = rating
+        
