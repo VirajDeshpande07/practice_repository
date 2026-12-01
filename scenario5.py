@@ -22,3 +22,9 @@ class Patient:
             raise ValueError("Bill value must not be negative")
         self.__bill_amount=bill
 
+    def display(self):
+        print("\n===Patient Details===")
+        print("Patient Id: ",self.p_id)
+        print("Patient Name: ",self.p_name)
+        print("Patient Age: ",self.age)
+        print("Register Date: ",self.registration_date)
