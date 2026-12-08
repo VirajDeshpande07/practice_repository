@@ -36,4 +36,14 @@ class DoublyLinkedList:
             temp.next = newnode
             newnode.prev = temp
 
-    
+    # Delete from beginning
+    def delete_beginning(self):
+        if self.head is None:
+            print("List is empty")
+        else:
+            self.head = self.head.next
+
+            if self.head is not None:
+                self.head.prev = None
+
+   
