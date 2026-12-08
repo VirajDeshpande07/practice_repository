@@ -74,3 +74,21 @@ class DoublyLinkedList:
             print("None")
 
 
+# Main program
+dll = DoublyLinkedList()
+
+dll.insert_beginning(20)
+dll.insert_beginning(10)
+dll.insert_end(30)
+dll.insert_end(40)
+
+print("Doubly Linked List:")
+dll.display()
+
+dll.delete_beginning()
+print("After deleting beginning:")
+dll.display()
+
+dll.delete_end()
+print("After deleting end:")
+dll.display()
