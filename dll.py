@@ -60,4 +60,17 @@ class DoublyLinkedList:
 
             temp.prev.next = None
 
-   
+    # Display list
+    def display(self):
+        if self.head is None:
+            print("List is empty")
+        else:
+            temp = self.head
+
+            while temp is not None:
+                print(temp.data, end=" <-> ")
+                temp = temp.next
+
+            print("None")
+
+
