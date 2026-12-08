@@ -21,4 +21,19 @@ class DoublyLinkedList:
             self.head.prev = newnode
             self.head = newnode
 
-   
+    # Insert at end
+    def insert_end(self, data):
+        newnode = Node(data)
+
+        if self.head is None:
+            self.head = newnode
+        else:
+            temp = self.head
+
+            while temp.next is not None:
+                temp = temp.next
+
+            temp.next = newnode
+            newnode.prev = temp
+
+    
