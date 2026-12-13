@@ -15,5 +15,10 @@ def display(self):
         print(temp.data,end=" -> ")
         temp = temp.next
     print("none")
+#operation 2 : insert at beginning 
+def insertatbegin(self,data):
+    new_node = Node(data)
+    new_node.next = self.head
+    self.head = new_node
 #object creation
 ll = linkedlist()
