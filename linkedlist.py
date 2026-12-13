@@ -12,7 +12,7 @@ class linkedlist:
 def display(self):
     temp = self.head
     while temp.next is not None:
-        print(temp.data,end="->")
+        print(temp.data,end=" -> ")
         temp = temp.next
     print("none")
 #object creation
