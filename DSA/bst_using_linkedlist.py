@@ -31,7 +31,7 @@ class BST:
             print(rt.data,end=" ")
             self.inorder(rt.right)
 
-    def preorder(self,rt):      # root -> left -> right 
+    def preorder(self,rt):       # root -> left -> right 
         if rt is None:
             return 
         else:
@@ -57,3 +57,14 @@ class BST:
             else:
                 temp = temp.right
         return False
+
+    def minmax(self,rt):
+        temp = rt
+        while temp.left:
+            temp = temp.left
+        print("Minimum value: ",temp.data)
+        temp = rt
+        while temp.right:
+            temp = temp.right
+        print("Maximum value: ",temp.data)
+        
