@@ -6,13 +6,16 @@ class Node:
         self.right=None
 class BST:
     cnt = 0
+    def __init__(self):
+        self.root = None
+        
     def insert(self,new_node):
         if self.root is None:
             self.root = new_node
         else:
             temp = self.root
             while True:
-                if new_node.data < temp.root:
+                if new_node.data < temp.data:
                     if temp.left is None:
                         temp.left = new_node
                         return 
@@ -67,4 +70,13 @@ class BST:
         while temp.right:
             temp = temp.right
         print("Maximum value: ",temp.data)
-        
+
+b1 = BST()
+b1.insert(Node(100))
+b1.insert(Node(20))
+b1.insert(Node(30))
+b1.insert(Node(60))
+b1.insert(Node(120))
+b1.insert(Node(40))
+b1.insert(Node(70))
+b1.insert(Node(50))
