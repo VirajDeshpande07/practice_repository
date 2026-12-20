@@ -1,0 +1,26 @@
+#BST using Linked List- Insert, Delete, Inorder, Preorder, Postorder, Count, Findminmax, Search
+class Node:
+    def __init__(self,value):
+        self.left=None
+        self.data=value
+        self.right=None
+class BST:
+    cnt = 0
+    def insert(self,new_node):
+        if self.root is None:
+            self.root = new_node
+        else:
+            temp = self.root
+            while True:
+                if new_node.data < temp.root:
+                    if temp.left is None:
+                        temp.left = new_node
+                        return 
+                    else:
+                        temp = temp.left
+                else:
+                    if temp.right is None:
+                        temp.right = new_node
+                        return 
+                    temp = temp.right 
+                    
