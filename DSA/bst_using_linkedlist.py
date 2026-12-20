@@ -30,4 +30,13 @@ class BST:
             self.inorder(rt.left)
             print(rt.data,end=" ")
             self.inorder(rt.right)
+
+    def preorder(self,rt):
+        if rt is None:
+            return 
+        else:
+            print(rt.data,end=" ")
+            self.preorder(rt.left)
+            self.preorder(rt.right)
+            
                     
