@@ -8,7 +8,7 @@ class BST:
     cnt = 0
     def __init__(self):
         self.root = None
-        
+
     def insert(self,new_node):
         if self.root is None:
             self.root = new_node
@@ -80,3 +80,11 @@ b1.insert(Node(120))
 b1.insert(Node(40))
 b1.insert(Node(70))
 b1.insert(Node(50))
+print("\n Inorder")
+b1.inorder(b1.root)
+print("\n Preorder")
+b1.preorder(b1.root)
+print("\npostorder")
+b1.postorder(b1.root)
+b1.minmax(b1.root)
+
