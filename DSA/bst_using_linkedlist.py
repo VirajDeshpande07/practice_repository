@@ -23,7 +23,7 @@ class BST:
                         temp.right = new_node
                         return 
                     temp = temp.right 
-    def inorder(self,rt):
+    def inorder(self,rt):        # left -> root -> right
         if rt is None:
             return 
         else:
@@ -31,12 +31,20 @@ class BST:
             print(rt.data,end=" ")
             self.inorder(rt.right)
 
-    def preorder(self,rt):
+    def preorder(self,rt):      # root -> left -> right 
         if rt is None:
             return 
         else:
             print(rt.data,end=" ")
             self.preorder(rt.left)
             self.preorder(rt.right)
+
+    def postorder(self,rt):
+        if rt is None:
+            return
+        else:
+            self.postorder(rt.left)
+            self.postorder(rt.right)
+            print(rt.data,end=" ")
             
                     
