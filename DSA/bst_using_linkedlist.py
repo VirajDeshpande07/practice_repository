@@ -46,5 +46,14 @@ class BST:
             self.postorder(rt.left)
             self.postorder(rt.right)
             print(rt.data,end=" ")
-            
-                    
+
+    def search(self,key):
+        temp = self.root
+        while temp:
+            if temp.data==key:
+                return True
+            elif key < temp.data:
+                temp = temp.left
+            else:
+                temp = temp.right
+        return False
