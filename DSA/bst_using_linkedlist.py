@@ -42,7 +42,7 @@ class BST:
             self.preorder(rt.left)
             self.preorder(rt.right)
 
-    def postorder(self,rt):
+    def postorder(self,rt):       # left -> right -> root
         if rt is None:
             return
         else:
@@ -86,5 +86,6 @@ print("\n Preorder")
 b1.preorder(b1.root)
 print("\npostorder")
 b1.postorder(b1.root)
+print("\n find min and max")
 b1.minmax(b1.root)
 
