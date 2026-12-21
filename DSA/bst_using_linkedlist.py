@@ -88,4 +88,5 @@ print("\npostorder")
 b1.postorder(b1.root)
 print("\n find min and max")
 b1.minmax(b1.root)
-
+print(b1.search(50))
+print(b1.search(130))
