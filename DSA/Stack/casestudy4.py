@@ -34,4 +34,50 @@ class Stack:
         if self.top is None:
             print("No records available for delete")
         else:
+            print("Processed Records")
+            print("Book ID: ",self.top.bid)
+            print("Book Name: ",self.top.bname)
             self.top = self.top.next 
+
+    def peek(self):
+        if self.top is None:
+            print("No records available")
+        else:
+            print("Book Id: ",self.top.bid)
+            print("Book Name: ",self.top.bname)
+
+    def search(self,bid):
+        if self.top is None:
+            print("No records available")
+        else:
+            temp = self.top
+            while temp is not None:
+                if temp.bid == bid:
+                    print("Book found: ",temp.bname)
+                    return 
+                temp = temp.next
+            else:
+                print("not found")
+
+    def display(self):
+        if self.top is None:
+            print("no records available")
+        else:
+            temp = self.top
+            while temp is not None:
+                print("Book Id: ",temp.bid)
+                print("Book Name: ",temp.bname)
+                temp = temp.next
+
+    def count(self):
+        if self.top is None:
+            print("No records available")
+        else:
+            temp = self.top
+            cnt = 0
+            while temp is not None:
+                cnt = cnt+1
+                temp = temp.next
+            print("Total records: ",cnt)
+            
+                
