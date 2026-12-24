@@ -79,5 +79,39 @@ class Stack:
                 cnt = cnt+1
                 temp = temp.next
             print("Total records: ",cnt)
-            
+
+# main program 
+s = Stack()
+while True:
+    print("1. Insert book records")
+    print("2. Delete book records")
+    print("3. Display the recent book")
+    print("4. Search for the book")
+    print("5. Display all the books")
+    print("Count the number of records")
+
+    choice = int(input('Enter your choice'))
+
+    if choice == 1:
+        bid = int(input("Enter book id: "))
+        bname = input("Enter book name: ")
+        s.push(bid,bname)
+    elif choice == 2:
+        s.pop()
+    elif choice == 3:
+        s.peek()
+    elif choice == 4:
+        bid = int(input("enter bid you want to search: "))
+        s.search(bid)
+
+    elif choice == 5:
+        s.display()
+
+    elif choice == 6:
+        s.count()
+        break
+    else:
+        print("invalic choice.")
+
+
                 
