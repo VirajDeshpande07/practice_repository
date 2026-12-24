@@ -29,7 +29,7 @@ class Stack:
         else:
             print("Booked tickets: ")
             for i in range(len(self.tickets)-1,-1,-1):
-                print(self.tickets(i))
+                print(self.tickets[i])
 
         #search for the ticket
     def search(self,ticket_id):
@@ -50,6 +50,7 @@ while True:
     print("2.Cancel the latest ticket ticket")
     print("3.Display the tickets")
     print("4.Search for the ticket")
+    print("5.Total number of tickets booked")
 
     choice = int(input("Enter your option: "))
 
@@ -70,6 +71,7 @@ while True:
     elif choice == 5:
         print("Number of tickets booked: ")
         s.count()
+        break
     else:
         print("Invalid choice")
         print("Thank you.")
