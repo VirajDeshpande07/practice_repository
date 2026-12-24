@@ -70,9 +70,6 @@ class Stack:
                 temp = temp.next
 
     def count(self):
-        if self.top is None:
-            print("No records available")
-        else:
             temp = self.top
             cnt = 0
             while temp is not None:
@@ -88,7 +85,7 @@ while True:
     print("3. Display the recent book")
     print("4. Search for the book")
     print("5. Display all the books")
-    print("Count the number of records")
+    print("6.Count the number of records")
 
     choice = int(input('Enter your choice'))
 
