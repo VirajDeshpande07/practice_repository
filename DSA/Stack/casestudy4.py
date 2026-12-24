@@ -23,3 +23,15 @@ class Node:
 class Stack:
     def __init__(self):
         self.top = None    # ensures stack is empty
+
+    def push(self,bid,bname):
+        new_node = Node(bid,bname)
+        new_node.next = self.top
+        self.top = new_node
+        print("Book record inserted successfully")
+
+    def pop(self):
+        if self.top is None:
+            print("No records available for delete")
+        else:
+            self.top = self.top.next 
