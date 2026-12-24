@@ -111,7 +111,7 @@ while True:
         s.count()
         break
     else:
-        print("invalic choice.")
+        print("invalid choice.")
 
 
                 
