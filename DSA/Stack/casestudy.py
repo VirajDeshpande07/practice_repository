@@ -38,5 +38,38 @@ class Stack:
         else:
             print("Ticket id not found ")
 
+    def count(self):
+        print("Count of the total booked tickets: ",len(self.tickets))
+
 #main program 
 s = Stack()           
+
+while True:
+    print("\n ---Ticket booking system---")
+    print("1.Book a ticket")
+    print("2.Cancel the latest ticket ticket")
+    print("3.Display the tickets")
+    print("4.Search for the ticket")
+
+    choice = int(input("Enter your option: "))
+
+    if choice == 1:
+        ticket_id = int(input("Enter ticket id: "))
+        s.push(ticket_id)
+
+    elif choice == 2:
+        s.pop()
+
+    elif choice == 3:
+        s.display()
+
+    elif choice == 4:
+        ticket_id = int(input("Search for the ticket id: "))
+        s.search(ticket_id)
+
+    elif choice == 5:
+        print("Number of tickets booked: ")
+        s.count()
+    else:
+        print("Invalid choice")
+        print("Thank you.")
