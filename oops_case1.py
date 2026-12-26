@@ -22,6 +22,19 @@ class Patient:
         additional = self.get_bill()
         total = consultation + treatment + additional
         return total
+    def display(self):
+        print("\n ---Patient Records---")
+        print("Patient Id: ",self.pid)
+        print("Patient name: ",self.pname)
+        print("Patient Age: ",self.age)
+        print("Patient Bill: ",self.get_bill())
+        print("Total bill: ",self.calculate_amt())
+class Hospital: 
+    def __init__(self):
+        self.patients=[]
+    def add_patients(self,patient):
+        self.patients.append(patient)
+        print("Patient added successfully")
 # object creation 
-p1 = Patient(101,"Adam",56,7000)
-print("Total bill: ",p1.calculate_amt())
+p1 = Patient(101,"Adam",56,7000)    
+p1.display()
