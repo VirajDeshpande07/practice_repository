@@ -24,11 +24,11 @@ class Patient:
         return total
     def display(self):
         print("\n ---Patient Records---")
-        print("Patient Id: ",self.pid)
-        print("Patient name: ",self.pname)
-        print("Patient Age: ",self.age)
-        print("Patient Bill: ",self.get_bill())
-        print("Total bill: ",self.calculate_amt())
+        print("\nPatient Id: ",self.pid)
+        print("\nPatient name: ",self.pname)
+        print("\nPatient Age: ",self.age)
+        print("\nPatient Bill: ",self.get_bill())
+        print("\nTotal bill: ",self.calculate_amt())
 class Hospital: 
     def __init__(self):
         self.patients=[]
