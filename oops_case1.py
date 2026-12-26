@@ -35,6 +35,23 @@ class Hospital:
     def add_patients(self,patient):
         self.patients.append(patient)
         print("Patient added successfully")
+
+def generate_report(patient):
+    print("\n Generating reports for : ",patient.pname)
+    time.sleep(3)
+    patient.display()
+
 # object creation 
-p1 = Patient(101,"Adam",56,7000)    
+p1 = Patient(101,"Adam",56,7000)  
+p2 = Patient(102,"Eve",50,6000)  
+
+t1 = threading.Thread(target=generate_report, args=(p1,))
+t2 = threading.Thread(target=generate_report,args = (p2,))
+t1.start()
+t2.start()
+
+t1.join()
+t2.join()
+
 p1.display()
+p2.display()
