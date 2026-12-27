@@ -35,27 +35,34 @@ class BST:
             self.inorder(rt.right)
 
     def preorder(self,rt):
-        print(rt.data,end=" ")
-        self.preorder(rt.left)
-        self.preorder(rt.right)
+        if rt is None:
+            return 
+        else:
+            print(rt.data,end=" ")
+            self.preorder(rt.left)
+            self.preorder(rt.right)
 
     def postorder(self,rt):
-        self.postorder(rt.left)
-        self.postorder(rt.right)
-        print(rt.data,end=" ")
+        if rt is None:
+            return 
+        else:
+            self.postorder(rt.left)
+            self.postorder(rt.right)
+            print(rt.data,end=" ")
 
     def count(self,rt):
         if rt is None:
             return 0
-        return 1 + self.count(self.left) + self.count(self.right)
+        return 1 + self.count(rt.left) + self.count(rt.right)
     def minmax(self,rt):
         temp = rt
         while temp.left:
             temp = temp.left
-            print("Minimum: ",temp.data)
+        print("Minimum: ",temp.data)
+        temp = rt
         while temp.right:
             temp = temp.right 
-            print("Maximum: ",temp.data)
+        print("Maximum: ",temp.data)
 
     def search(self,key):
         temp = self.root
@@ -83,4 +90,15 @@ b1.preorder(b1.root)
 
 print("\n Postorder")
 b1.postorder(b1.root)
-       
+
+print("\n Count: ")
+print(b1.count(b1.root))
+
+print("\n Find min and max: ")
+b1.minmax(b1.root)
+
+key = int(input("Enter node to search: "))
+if b1.search(key):
+    print("found: ",key)
+else:
+    print("Not found")
