@@ -43,5 +43,44 @@ class BST:
         self.postorder(rt.left)
         self.postorder(rt.right)
         print(rt.data,end=" ")
-        
+
+    def count(self,rt):
+        if rt is None:
+            return 0
+        return 1 + self.count(self.left) + self.count(self.right)
+    def minmax(self,rt):
+        temp = rt
+        while temp.left:
+            temp = temp.left
+            print("Minimum: ",temp.data)
+        while temp.right:
+            temp = temp.right 
+            print("Maximum: ",temp.data)
+
+    def search(self,key):
+        temp = self.root
+        while temp:
+            if temp.data == key:
+                return True
+            elif key < temp.data:
+                temp = temp.left
+            else:
+                temp = temp.right
+        return False
+
+b1 = BST()
+b1.insert(Node(20))
+b1.insert(Node(30))
+b1.insert(Node(25))
+b1.insert(Node(35))
+b1.insert(Node(10))
+
+print("\n Inorder: ")
+b1.inorder(b1.root)
+
+print("\n Preorder")
+b1.preorder(b1.root)
+
+print("\n Postorder")
+b1.postorder(b1.root)
        
