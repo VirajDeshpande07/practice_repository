@@ -1,62 +1,73 @@
 import threading
-from datetime import date
-import time
+from datetime import date 
+import time 
 class Book:
-    def __init__(self,bid,bname,author,fine):
+    def __init__(self,bid,bname,author):
         self.bid = bid
         self.bname = bname 
         self.author = author 
-        self.__fine = fine
-        self.issue_date = date.today()
+        self.__fine = 0 
 
     def get_fine(self):
         return self.__fine
 
     def set_fine(self,new_fine):
-        if new_fine < 0:
+        try:
+          if new_fine < 0:
             raise ValueError("Fine cannot be negative")
-        self.__fine = new_fine
+          else:
+            self.__fine = new_fine
+        except ValueError as e:
+            print("Error: ",e)
 
     def calculate_fine(self):
         Base_fine = 50
         Late_return = 10
-        Additional = self.get_fine()
-        total = Base_fine + Late_return + Additional
-        return total
-
+        additional = self.__fine
+        total = Base_fine + Late_return + additional
+        return total 
+    
     def display(self):
-        print("\n --Library Book Records--")
-        print("\nBook ID: ",self.bid)
-        print("\nBook Name: ",self.bname)
-        print("\nAuthor of the book: ",self.author)
-        print("\nIssue Date: ",self.issue_date)
-        print("\nCurrent Fine: ",self.get_fine())
-        print("\nTotal fine: ",self.calculate_fine())
+        print("\n -Book records-")
+        print("\nBook Id: ",self.bid)
+        print("\n Book Name: ",self.bname)
+        print("\n Author Name: ",self.author)
+        print("\n Fine: ",self.__fine)
+
 class Library:
     def __init__(self):
         self.Books = []
-    def add_books(self,Books):
-        self.Books.append(Books)
+    def add_books(self,books):
+        self.Books.append(books)
         print("Books added successfully")
 
-def generate_report(Books):
-    print("Generating reports for : ",Books.bname)
-    time.sleep(3)
-    print("Generated successfully")
+def generate_report(self):
+    print("\n Generating Records...")
+    time.sleep(2)
+    print("\nReports generated: ")
 
-b1 = Book(101,"ABC","XYZ",0)
-b2 = Book(102,"PQR","RST",100)
-b3 = Book(103,"opq","uvw",150)
+b1 = Book(101,"ABC","XYZ")
+b1.set_fine(10)
 
-t1 = threading.Thread(target = generate_report,args=(b1, ))
+b2 = Book(102,"PQR","RST")
+b2.set_fine(50)
+
+b3 = Book(103,"opq","uvw")
+b3.set_fine(60)
+
+
+t1 = threading.Thread(target=generate_report,args=(b1, ))
 t2 = threading.Thread(target=generate_report,args=(b2, ))
 t3 = threading.Thread(target=generate_report,args=(b3, ))
+
 t1.start()
 t2.start()
 t3.start()
-t1.join ()
+
+t1.join()
 t2.join()
 t3.join()
+
 b1.display()
 b2.display()
 b3.display()
