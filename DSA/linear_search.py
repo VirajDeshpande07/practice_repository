@@ -7,4 +7,4 @@ for i in range(n):
         print("Element found at index: ",i)
         break
 else:
-    print("No element found ")
+    print("No element found ") 
