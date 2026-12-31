@@ -1,0 +1,25 @@
+employee_id,employee_name,department,experience_years,monthly_salary,projects_completed,performance_rating,work_mode
+101,Aarav Sharma,IT,5,78000,12,4.6,Hybrid
+102,Priya Nair,HR,3,48000,6,4.1,Office
+103,Rohan Verma,Finance,7,85000,10,4.4,Office
+104,Ananya Iyer,Marketing,4,58000,9,4.2,Remote
+105,Vikram Kulkarni,IT,8,96000,15,4.8,Remote
+106,Sneha Deshmukh,HR,6,65000,8,4.3,Hybrid
+107,Kabir Mehta,Finance,2,52000,5,3.8,Office
+108,Meera Joshi,Marketing,5,68000,11,4.5,Hybrid
+109,Arjun Reddy,IT,3,62000,8,4.2,Remote
+110,Kavya Pillai,HR,4,54000,7,3.9,Office
+111,Siddharth Rao,Finance,9,105000,13,4.7,Hybrid
+112,Neha Gupta,Marketing,2,45000,4,3.6,Remote
+113,Aditya Patil,IT,6,84000,14,4.7,Hybrid
+114,Divya Menon,HR,8,72000,9,4.4,Hybrid
+115,Karan Malhotra,Finance,5,74000,9,4.1,Office
+116,Riya Chatterjee,Marketing,7,79000,13,4.5,Remote
+117,Nikhil Bansal,IT,2,55000,6,4.0,Office
+118,Pooja Kulkarni,HR,1,42000,3,3.5,Office
+119,Varun Kapoor,Finance,4,63000,7,4.0,Hybrid
+120,Ishita Sengupta,Marketing,6,71000,10,4.3,Hybrid
+121,Devansh Tiwari,IT,10,112000,16,4.9,Remote
+122,Shruti Agarwal,HR,5,61000,7,4.2,Hybrid
+123,Pranav Joshi,Finance,3,57000,6,3.9,Office
+124,Tanvi Shah,Marketing,3,53000,7,4.0,Remote
