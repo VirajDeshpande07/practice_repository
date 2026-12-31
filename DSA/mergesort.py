@@ -1,13 +1,15 @@
+arr = [12,50,30,100,32,68]
 def mergesort(arr):
-    if len(arr) <= 1:
+    if len(arr)<=1:
         return arr
-    mid = len(arr) // 2 
-    left = mergesort(arr[:mid])
-    right = mergesort(arr[mid:])
+   
+    mid = len(arr)//2
+    left = mergesort(left[:mid])
+    right = mergesort(right[mid:])
     i=j=0
-    result = [] 
-    while i < len(left) and j < len(right):
-        if left[i] < right[j]:
+    result=[]
+    while i<len(left) and j<len(right):
+        if left[i]<right[j]:
             result.append(left[i])
             i+=1
         else:
@@ -16,12 +18,6 @@ def mergesort(arr):
 
     result.extend(left[i:])
     result.extend(right[j:])
-
-arr = []
-n = int(input("Enter the no of elements in the array: "))
-for i in range(n):
-    num = int(input("Enter elements : "))
-    arr.append(num)
-
 print("Original array: ",arr)
 print("Sorted array: ",mergesort(arr))
+
